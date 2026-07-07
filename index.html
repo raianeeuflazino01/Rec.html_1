@@ -1,65 +1,205 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <!-- Configurações estruturais -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Etapa 3: Novo título personalizado, focado em sinergia e futuro -->
-    <title>Sinergia Coletiva | Empatia Digital e Ecossistemas Colaborativos</title>
-    <!-- Vínculo com o arquivo CSS correspondente -->
-    <link rel="stylesheet" href="style.css">
+    <!-- TÍTULO EXCLUSIVO PERSONALIZADO -->
+    <title>Conexões Humanas: A Ciência da Empatia e Cooperação</title>
+    
+    <!-- ESTILO CSS MESCLADO DIRETAMENTE NO HTML -->
+    <style>
+        /* CONFIGURAÇÕES GERAIS E RESETS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f3f7f9; /* Tom suave de fundo para descanso visual */
+            color: #2b3a42; /* Cinza escuro para melhor legibilidade */
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* CONTAINER PRINCIPAL PARA REORGANIZAÇÃO DO CONTEÚDO */
+        .container-principal {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(43, 58, 66, 0.08); /* Sombra suave */
+            overflow: hidden;
+            padding: 40px;
+        }
+
+        /* CABEÇALHO PERSONALIZADO */
+        .cabecalho-impacto {
+            text-align: center;
+            border-bottom: 2px solid #e1e8ed;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .cabecalho-impacto h1 {
+            font-size: 2.8rem;
+            color: #1a5b6c; /* Azul-petróleo profundo */
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .cabecalho-impacto p {
+            font-size: 1.2rem;
+            color: #e06d53; /* Coral vibrante para contraste */
+            font-style: italic;
+        }
+
+        /* REORGANIZAÇÃO EM FLEXBOX DOS CARDS */
+        .conteudo-flex {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap; /* Garante responsividade em telas menores */
+            margin-bottom: 40px;
+        }
+
+        .card-artigo {
+            flex: 1;
+            min-width: 280px;
+            background-color: #fdfefe;
+            border-left: 5px solid #1a5b6c; /* Detalhe visual na borda esquerda */
+            padding: 25px;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+        }
+
+        .card-artigo h1 {
+            font-size: 1.5rem;
+            color: #1a5b6c;
+            margin-bottom: 15px;
+        }
+
+        .card-artigo p {
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        /* SEÇÃO DA LISTA DE EXEMPLOS */
+        .secao-lista {
+            background-color: #eef5f7;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+        }
+
+        .secao-lista h1 {
+            font-size: 1.6rem;
+            color: #1a5b6c;
+            margin-bottom: 15px;
+        }
+
+        .secao-lista ul {
+            list-style: none; /* Remove as bolinhas padrão */
+            margin-top: 15px;
+        }
+
+        .secao-lista li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+        }
+
+        /* Marcador personalizado usando CSS puro */
+        .secao-lista li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #e06d53; /* Cor coral para o marcador */
+            font-weight: bold;
+        }
+
+        /* RODAPÉ E LINKS PERSONALIZADOS */
+        .rodape-links {
+            text-align: center;
+            border-top: 2px solid #e1e8ed;
+            padding-top: 30px;
+        }
+
+        .rodape-links p {
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            color: #7f8c8d;
+        }
+
+        /* Estilização exclusiva para as tags <a> */
+        .link-customizado {
+            display: inline-block;
+            text-decoration: none;
+            color: #ffffff;
+            background-color: #1a5b6c;
+            padding: 12px 24px;
+            margin: 5px 10px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease; /* Efeito suave ao passar o mouse */
+            box-shadow: 0 4px 10px rgba(26, 91, 108, 0.2);
+        }
+
+        .link-customizado:hover {
+            background-color: #e06d53; /* Inverte a cor no hover */
+            transform: translateY(-2px); /* Efeito de flutuação */
+            box-shadow: 0 6px 15px rgba(224, 109, 83, 0.3);
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Cabeçalho de impacto em estilo minimalista -->
-    <div class="hero-header">
-        <h1>Sinergia Coletiva</h1>
-        <p>A evolução humana através da arquitetura social e do apoio mútuo.</p>
-    </div>
-
-    <!-- Div de agrupamento estrutural (Grid) -->
-    <div class="grid-container">
+    <!-- CONTAINER PRINCIPAL -->
+    <div class="container-principal">
         
-        <!-- Bloco de conteúdo teórico focado em inovação social -->
-        <div class="bloco-manifesto">
-            <p>A empatia no século XXI exige ir além do sentimento: ela demanda design social. Significa projetar espaços, ferramentas e interfaces digitais que valorizem a perspectiva humana, transformando a tela em um ponto de encontro e compreensão real.</p>
-            <p>A cooperação descentralizada surge como a ferramenta definitiva para resolver problemas complexos. Quando indivíduos compartilham recursos, códigos, ideias e infraestruturas, o conhecimento deixa de ser propriedade e se transforma em um bem comum ativo.</p>
+        <!-- CABEÇALHO DE IMPACTO -->
+        <div class="cabecalho-impacto">
+            <h1>Sinergia Social</h1>
+            <p>Como a empatia e o trabalho coletivo moldam o futuro da humanidade.</p>
         </div>
 
-        <!-- Lista de pilares práticos e conceituais do tema -->
-        <div class="bloco-pilares">
-            <h1>Nossos Pilares</h1>
+        <!-- SEÇÃO DE CONTEÚDO EM GRID/FLEX -->
+        <div class="conteudo-flex">
+            
+            <!-- CARD 1: EMPATIA -->
+            <div class="card-artigo">
+                <h1>O Filtro da Empatia</h1>
+                <p>Empatia não é apenas sentir pelo outro, mas sim compreender o mundo sob a perspectiva de outra realidade. No cenário atual, ela funciona como um filtro social essencial, capaz de quebrar barreiras ideológicas e construir pontes onde antes existiam abismos de isolamento.</p>
+            </div>
+
+            <!-- CARD 2: COOPERAÇÃO -->
+            <div class="card-artigo">
+                <h1>Cooperação Coletiva</h1>
+                <p>Nenhuma grande conquista humana foi realizada de forma isolada. A cooperação transforma o esforço individual em impacto sistêmico. Quando colaboramos, otimizamos recursos, unimos talentos diversos e geramos soluções sustentáveis para crises globais complexas.</p>
+            </div>
+
+        </div>
+
+        <!-- SEÇÃO DE LISTA PERSONALIZADA -->
+        <div class="secao-lista">
+            <h1>Pilares Práticos da Mudança</h1>
+            <p>Veja como aplicar esses conceitos no dia a dia através de quatro atitudes fundamentais:</p>
             <ul>
-                <li>
-                    <div class="card-pilar">
-                        <strong>Inteligência Coletiva:</strong> Somar perspectivas individuais para criar soluções que ninguém conseguiria desenvolver sozinho.
-                    </div>
-                </li>
-                <li>
-                    <div class="card-pilar">
-                        <strong>Arquitetura Aberta:</strong> Construir sistemas transparentes onde qualquer pessoa interessada possa auditar, sugerir melhorias e colaborar.
-                    </div>
-                </li>
-                <li>
-                    <div class="card-pilar">
-                        <strong>Pontes de Diálogo:</strong> Desenvolver canais de comunicação focados na resolução de conflitos e na busca por consensos saudáveis.
-                    </div>
-                </li>
-                <li>
-                    <div class="card-pilar">
-                        <strong>Impacto Distribuído:</strong> Garantir que os frutos da cooperação alcancem as pontas mais vulneráveis da nossa sociedade.
-                    </div>
-                </li>
+                <li><strong>Escuta Ativa:</strong> Silenciar os próprios julgamentos para realmente absorver a dor e a necessidade de quem fala.</li>
+                <li><strong>Projetos de Código Aberto:</strong> Colaboração digital onde desenvolvedores do mundo todo constroem ferramentas gratuitas.</li>
+                <li><strong>Comunicação Não-Violenta:</strong> Expressar sentimentos e necessidades de forma clara sem atacar ou criar defesas no outro.</li>
+                <li><strong>Redes de Apoio Local:</strong> Grupos comunitários focados em suprir carências de alimentação, educação e afeto na vizinhança.</li>
             </ul>
         </div>
 
-        <!-- Seção de chamamento com links integrados e estilizados em formato flat -->
-        <div class="bloco-rodape-links">
-            <h1>Participe da Construção</h1>
-            <div class="links-alinhados">
-                <a href="https://creativecommons.org.br" target="_blank">Conheça as Licenças Livres</a>
-                <a href="https://github.com" target="_blank">Explore Projetos de Código Aberto</a>
-            </div>
+        <!-- RODAPÉ COM LINKS PERSONALIZADOS -->
+        <div class="rodape-links">
+            <p>Desenvolvido para fins educacionais. Faça parte deste movimento global.</p>
+            <!-- LINKS CUSTOMIZADOS -->
+            <a href="https://github.com" class="link-customizado" target="_blank">Repositório do Projeto</a>
+            <a href="https://un.org" class="link-customizado" target="_blank">Projetos Globais ONU</a>
         </div>
 
     </div>
