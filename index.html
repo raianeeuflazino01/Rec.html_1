@@ -3,205 +3,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- TÍTULO EXCLUSIVO PERSONALIZADO -->
-    <title>Conexões Humanas: A Ciência da Empatia e Cooperação</title>
+    <title>Empatia & Cooperação: Pilares do Futuro</title>
     
-    <!-- ESTILO CSS MESCLADO DIRETAMENTE NO HTML -->
+    <!-- CSS Unificado (Estilo Próprio e Customizado) -->
     <style>
-        /* CONFIGURAÇÕES GERAIS E RESETS */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        /* Configurações Globais */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f3f7f9; /* Tom suave de fundo para descanso visual */
-            color: #2b3a42; /* Cinza escuro para melhor legibilidade */
+            background-color: #f4f7f6;
+            color: #2c3e50;
+            margin: 0;
+            padding: 0;
             line-height: 1.6;
-            padding: 40px 20px;
         }
 
-        /* CONTAINER PRINCIPAL PARA REORGANIZAÇÃO DO CONTEÚDO */
-        .container-principal {
-            max-width: 1000px;
-            margin: 0 auto;
-            background-color: #ffffff;
-            border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(43, 58, 66, 0.08); /* Sombra suave */
-            overflow: hidden;
-            padding: 40px;
-        }
-
-        /* CABEÇALHO PERSONALIZADO */
-        .cabecalho-impacto {
+        /* Seção do Topo / Cabeçalho */
+        .header {
+            background: linear-gradient(135deg, #0f4c81, #1abc9c);
+            color: #ffffff;
             text-align: center;
-            border-bottom: 2px solid #e1e8ed;
-            padding-bottom: 30px;
-            margin-bottom: 40px;
+            padding: 60px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
         }
 
-        .cabecalho-impacto h1 {
+        .header h1 {
             font-size: 2.8rem;
-            color: #1a5b6c; /* Azul-petróleo profundo */
-            margin-bottom: 10px;
-            font-weight: 800;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: 1px;
         }
 
-        .cabecalho-impacto p {
+        .header p {
             font-size: 1.2rem;
-            color: #e06d53; /* Coral vibrante para contraste */
-            font-style: italic;
+            margin-top: 15px;
+            opacity: 0.9;
         }
 
-        /* REORGANIZAÇÃO EM FLEXBOX DOS CARDS */
-        .conteudo-flex {
-            display: flex;
-            gap: 30px;
-            flex-wrap: wrap; /* Garante responsividade em telas menores */
-            margin-bottom: 40px;
+        /* Container Principal de Conteúdo */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
         }
 
-        .card-artigo {
-            flex: 1;
-            min-width: 280px;
-            background-color: #fdfefe;
-            border-left: 5px solid #1a5b6c; /* Detalhe visual na borda esquerda */
-            padding: 25px;
-            border-radius: 4px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+        /* Blocos de Conteúdo Organizados por DIVs */
+        .content-section {
+            background-color: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            border-left: 5px solid #1abc9c;
         }
 
-        .card-artigo h1 {
-            font-size: 1.5rem;
-            color: #1a5b6c;
-            margin-bottom: 15px;
+        .content-section h1 {
+            color: #0f4c81;
+            font-size: 1.8rem;
+            margin-top: 0;
         }
 
-        .card-artigo p {
-            font-size: 1rem;
+        .content-section p {
+            font-size: 1.05rem;
+            color: #555;
             text-align: justify;
         }
 
-        /* SEÇÃO DA LISTA DE EXEMPLOS */
-        .secao-lista {
-            background-color: #eef5f7;
-            padding: 30px;
+        /* Seção da Lista de Exemplos */
+        .list-section {
+            background-color: #ffffff;
+            padding: 35px;
             border-radius: 12px;
-            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            border-left: 5px solid #0f4c81;
         }
 
-        .secao-lista h1 {
-            font-size: 1.6rem;
-            color: #1a5b6c;
-            margin-bottom: 15px;
+        .list-section h1 {
+            color: #0f4c81;
+            font-size: 1.8rem;
+            margin-top: 0;
         }
 
-        .secao-lista ul {
-            list-style: none; /* Remove as bolinhas padrão */
-            margin-top: 15px;
+        .list-section ul {
+            list-style-type: none;
+            padding: 0;
         }
 
-        .secao-lista li {
-            position: relative;
-            padding-left: 25px;
+        .list-section li {
+            background-color: #f8faf9;
             margin-bottom: 12px;
-            font-size: 1.05rem;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #34495e;
+            transition: transform 0.2s;
+            border: 1px solid #e2e8f0;
         }
 
-        /* Marcador personalizado usando CSS puro */
-        .secao-lista li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #e06d53; /* Cor coral para o marcador */
-            font-weight: bold;
+        /* Efeito visual ao passar o mouse nos itens da lista */
+        .list-section li:hover {
+            transform: translateX(5px);
+            background-color: #effaf7;
         }
 
-        /* RODAPÉ E LINKS PERSONALIZADOS */
-        .rodape-links {
+        /* Rodapé e Links Personalizados */
+        .footer {
             text-align: center;
-            border-top: 2px solid #e1e8ed;
-            padding-top: 30px;
-        }
-
-        .rodape-links p {
-            margin-bottom: 20px;
-            font-size: 0.95rem;
-            color: #7f8c8d;
-        }
-
-        /* Estilização exclusiva para as tags <a> */
-        .link-customizado {
-            display: inline-block;
-            text-decoration: none;
+            padding: 40px 20px;
+            background-color: #0f4c81;
             color: #ffffff;
-            background-color: #1a5b6c;
-            padding: 12px 24px;
-            margin: 5px 10px;
-            border-radius: 30px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: all 0.3s ease; /* Efeito suave ao passar o mouse */
-            box-shadow: 0 4px 10px rgba(26, 91, 108, 0.2);
+            margin-top: 60px;
         }
 
-        .link-customizado:hover {
-            background-color: #e06d53; /* Inverte a cor no hover */
-            transform: translateY(-2px); /* Efeito de flutuação */
-            box-shadow: 0 6px 15px rgba(224, 109, 83, 0.3);
+        .footer p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        /* Estilização dos Links <a> */
+        .footer a {
+            display: inline-block;
+            color: #1abc9c;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            padding: 10px 20px;
+            border: 2px solid #1abc9c;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .footer a:hover {
+            background-color: #1abc9c;
+            color: #0f4c81;
         }
     </style>
 </head>
 <body>
 
-    <!-- CONTAINER PRINCIPAL -->
-    <div class="container-principal">
+    <!-- Cabeçalho Principal -->
+    <div class="header">
+        <h1>Empatia & Cooperação</h1>
+        <p>Construindo pontes humanas em um mundo digital</p>
+    </div>
+
+    <!-- Corpo de Conteúdo Centralizado -->
+    <div class="container">
         
-        <!-- CABEÇALHO DE IMPACTO -->
-        <div class="cabecalho-impacto">
-            <h1>Sinergia Social</h1>
-            <p>Como a empatia e o trabalho coletivo moldam o futuro da humanidade.</p>
+        <!-- Bloco 1: O Conceito de Empatia -->
+        <div class="content-section">
+            <h1>A Revolução do Olhar Altruísta</h1>
+            <p>
+                A empatia vai muito além de "se colocar no lugar do outro". Ela representa a capacidade cognitiva e emocional de decifrar as dores, necessidades e perspectivas alheias sem os filtros do pré-julgamento. No cenário atual, exercitar essa habilidade tornou-se uma ferramenta de sobrevivência social e evolução coletiva.
+            </p>
         </div>
 
-        <!-- SEÇÃO DE CONTEÚDO EM GRID/FLEX -->
-        <div class="conteudo-flex">
-            
-            <!-- CARD 1: EMPATIA -->
-            <div class="card-artigo">
-                <h1>O Filtro da Empatia</h1>
-                <p>Empatia não é apenas sentir pelo outro, mas sim compreender o mundo sob a perspectiva de outra realidade. No cenário atual, ela funciona como um filtro social essencial, capaz de quebrar barreiras ideológicas e construir pontes onde antes existiam abismos de isolamento.</p>
-            </div>
-
-            <!-- CARD 2: COOPERAÇÃO -->
-            <div class="card-artigo">
-                <h1>Cooperação Coletiva</h1>
-                <p>Nenhuma grande conquista humana foi realizada de forma isolada. A cooperação transforma o esforço individual em impacto sistêmico. Quando colaboramos, otimizamos recursos, unimos talentos diversos e geramos soluções sustentáveis para crises globais complexas.</p>
-            </div>
-
+        <!-- Bloco 2: O Conceito de Cooperação -->
+        <div class="content-section">
+            <h1>Cooperação como Motor de Evolução</h1>
+            <p>
+                Grandes marcos da história humana não foram alcançados de forma isolada. A cooperação é o ato de unir habilidades individuais em prol de um ecossistema equilibrado. Quando cooperamos, transformamos a competição predatória em um ambiente de crescimento mútuo e sustentável.
+            </p>
         </div>
 
-        <!-- SEÇÃO DE LISTA PERSONALIZADA -->
-        <div class="secao-lista">
-            <h1>Pilares Práticos da Mudança</h1>
-            <p>Veja como aplicar esses conceitos no dia a dia através de quatro atitudes fundamentais:</p>
+        <!-- Bloco 3: Lista de Práticas Reais (Requisito de Itens Ampliados) -->
+        <div class="list-section">
+            <h1>Como Praticar no Cotidiano?</h1>
             <ul>
-                <li><strong>Escuta Ativa:</strong> Silenciar os próprios julgamentos para realmente absorver a dor e a necessidade de quem fala.</li>
-                <li><strong>Projetos de Código Aberto:</strong> Colaboração digital onde desenvolvedores do mundo todo constroem ferramentas gratuitas.</li>
-                <li><strong>Comunicação Não-Violenta:</strong> Expressar sentimentos e necessidades de forma clara sem atacar ou criar defesas no outro.</li>
-                <li><strong>Redes de Apoio Local:</strong> Grupos comunitários focados em suprir carências de alimentação, educação e afeto na vizinhança.</li>
+                <li>Desenvolver a escuta ativa, validando o sentimento do outro antes de aconselhar.</li>
+                <li>Compartilhar materiais e conhecimentos técnicos sem visar recompensas financeiras.</li>
+                <li>Apoiar pequenos produtores, comércios locais e projetos sociais do seu bairro.</li>
+                <li>Praticar o voluntariado digital, ajudando na inclusão tecnológica de idosos.</li>
+                <li>Exercer o feedback construtivo nos ambientes de estudos e de trabalho.</li>
             </ul>
         </div>
 
-        <!-- RODAPÉ COM LINKS PERSONALIZADOS -->
-        <div class="rodape-links">
-            <p>Desenvolvido para fins educacionais. Faça parte deste movimento global.</p>
-            <!-- LINKS CUSTOMIZADOS -->
-            <a href="https://github.com" class="link-customizado" target="_blank">Repositório do Projeto</a>
-            <a href="https://un.org" class="link-customizado" target="_blank">Projetos Globais ONU</a>
-        </div>
+    </div>
 
+    <!-- Rodapé com Links Customizados -->
+    <div class="footer">
+        <p>Vamos cocriar uma realidade mais humana e colaborativa?</p>
+        <div>
+            <a href="https://github.com" target="_blank">Acesse meu GitHub</a>
+            <a href="#topo">Voltar ao Topo</a>
+        </div>
     </div>
 
 </body>
